@@ -40,3 +40,11 @@ beront:
   dominios: { api: beront.com }
   puertos: [8131, 8132]
   base: postgres
+
+dhextras:
+  dueno: ochy
+  repo: gochoag/dhextras
+  dominios: { api: dhextras.ochylabs.top }
+  puertos: [8141, 8142]
+  base: postgres
+  salud: /health
